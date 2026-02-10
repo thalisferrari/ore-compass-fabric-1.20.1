@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(set:*)",
+      "Bash(chcp:*)",
+      "Bash(java -version:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(find:*)",
+      "Bash(xargs ls:*)",
+      "Bash(xargs cat:*)",
+      "WebSearch",
+      "Bash(ls:*)",
+      "Bash(./gradlew clean build:*)",
+      "Bash(del \"D:\\\\Work\\\\projects\\\\minecraft\\\\ore-compass-neoforge-1.21.1\\\\src\\\\main\\\\java\\\\com\\\\orecompass\\\\client\\\\OreCompassHudOverlay.java\")",
+      "Bash(del \"D:\\\\Work\\\\projects\\\\minecraft\\\\ore-compass-neoforge-1.21.1\\\\temp_old_texture.png\")",
+      "Bash(cat:*)",
+      "WebFetch(domain:fabricmc.net)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(dir:*)",
+      "Bash(del \"D:\\\\Work\\\\projects\\\\minecraft\\\\ore-compass-fabric-1.20.1\\\\src\\\\main\\\\resources\\\\META-INF\\\\neoforge.mods.toml\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

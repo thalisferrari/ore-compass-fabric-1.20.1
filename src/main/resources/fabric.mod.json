@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ore_compass",
+  "version": "${version}",
+  "name": "Ore Compass",
+  "description": "Compass for tracking any type of ores.",
+  "authors": [
+    "thalislf"
+  ],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "icon": "assets/ore_compass/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.orecompass.OreCompass"
+    ],
+    "client": [
+      "com.orecompass.client.OreCompassClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
